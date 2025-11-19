@@ -1,0 +1,19 @@
+Overview:
+- Retained the original RGT structure while recontextualizing the role for this Shopify app monorepo.
+
+Changes:
+- Updated project metadata (name, domain, role description) to match the repository’s full-stack Shopify app focus.
+- Replaced prior objectives with goals tied to backend Express work, frontend Next.js UI, Shopify API integration, and developer experience.
+- Swapped business-oriented functions for technical capabilities (API design, data modeling, Shopify integration, etc.) that the agent can execute within this codebase.
+- Expanded trigger set to include `/plan` and clarified each action around repository workflows.
+- Refreshed example CLI usage to align with realistic development tasks and file paths in this project.
+
+Why:
+- The previous Hill Country Blooms persona centered on marketing and local partnerships, which did not apply to this repo’s engineering needs.
+- Aligning objectives and functions with backend/frontend directories gives the agent actionable scope over actual code artifacts.
+- Refining triggers and commands sets expectations for how the agent should operate inside the Codex CLI environment used here.
+
+Impact:
+- Agent prompts now direct efforts toward shipping app features, integrations, and tooling relevant to this project.
+- Maintainers can onboard the agent as a development assistant without rewriting the spec from scratch.
+- Future extensions (tests, deployment automation, observability) can build on the clarified responsibilities.

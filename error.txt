@@ -1,0 +1,81 @@
+ npm run build --prefix frontend/
+
+> frontend@1.0.0 build
+> next build
+
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\aarel\Documents\coding\shopify-app\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles:
+   * C:\Users\aarel\Documents\coding\shopify-app\frontend\package-lock.json
+
+   ▲ Next.js 16.0.1 (Turbopack)
+
+ ✓ Finished TypeScript in 1379.7ms
+   Creating an optimized production build ...
+Error: Cannot apply unknown utility class `bg-gray-50`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at onInvalidCandidate (file:///C:/Users/aarel/Documents/coding/shopify-app/frontend/node_modules/tailwindcss/dist/chunk-OQ4W6SLL.mjs:21:1314])
+    [at Ae (file:///C:/Users/aarel/Documents/coding/shopify-app/frontend/node_modules/tailwindcss/dist/chunk-OQ4W6SLL.mjs:16:36337])
+    [at file:///C:/Users/aarel/Documents/coding/shopify-app/frontend/node_modules/tailwindcss/dist/chunk-OQ4W6SLL.mjs:21:355]
+    [at hr (file:///C:/Users/aarel/Documents/coding/shopify-app/frontend/node_modules/tailwindcss/dist/chunk-OQ4W6SLL.mjs:3:1718])
+    [at I (file:///C:/Users/aarel/Documents/coding/shopify-app/frontend/node_modules/tailwindcss/dist/chunk-OQ4W6SLL.mjs:3:1377])
+    [at xe (file:///C:/Users/aarel/Documents/coding/shopify-app/frontend/node_modules/tailwindcss/dist/chunk-OQ4W6SLL.mjs:21:172])
+    [at zi (file:///C:/Users/aarel/Documents/coding/shopify-app/frontend/node_modules/tailwindcss/dist/chunk-OQ4W6SLL.mjs:38:294])
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    [at async Ba (file:///C:/Users/aarel/Documents/coding/shopify-app/frontend/node_modules/tailwindcss/dist/chunk-OQ4W6SLL.mjs:38:631])
+    [at async iu (file:///C:/Users/aarel/Documents/coding/shopify-app/frontend/node_modules/@tailwindcss/node/dist/index.mjs:10:3358])
+
+> Build error occurred
+Error: Turbopack build failed with 3 errors:
+./frontend/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\aarel\Documents\coding\shopify-app\frontend\styles\globals.css:1:1: Cannot apply unknown utility class `bg-gray-50`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    at Input.error (frontend/node_modules/postcss/lib/input.js:135:16) [C:\Users\aarel\Documents\coding\shopify-app\frontend\.next\build\chunks\9e883_174fdf60._.js:4651:22]
+    at Root.error (frontend/node_modules/postcss/lib/node.js:146:32) [C:\Users\aarel\Documents\coding\shopify-app\frontend\.next\build\chunks\9e883_174fdf60._.js:928:38]
+    [at Object.Once (file:///C:/Users/aarel/Documents/coding/shopify-app/frontend/node_modules/@tailwindcss/postcss/dist/index.mjs:10:6630)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:105:5)]
+    at async LazyResult.runAsync (frontend/node_modules/postcss/lib/lazy-result.js:293:11) [C:\Users\aarel\Documents\coding\shopify-app\frontend\.next\build\chunks\9e883_174fdf60._.js:6206:21]
+    at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34) [C:\Users\aarel\Documents\coding\shopify-app\frontend\.next\build\chunks\[root-of-the-server]__67e6589f._.js:172:36]
+    at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23) [C:\Users\aarel\Documents\coding\shopify-app\frontend\.next\build\chunks\[root-of-the-server]__138e99eb._.js:443:31]
+
+Import trace:
+  Browser:
+    ./frontend/styles/globals.css
+    ./frontend/pages/_app.tsx
+
+
+./frontend/node_modules/lightningcss/node/index.js:22:22
+Module not found: Can't resolve '../lightningcss.' <dynamic> '.node'
+  20 |     module.exports = require(`lightningcss-${parts.join('-')}`);
+  21 |   } catch (err) {
+> 22 |     module.exports = require(`../lightningcss.${parts.join('-')}.node`);
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 |   }
+  24 | }
+  25 |
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./frontend/node_modules/lightningcss/node/index.js:17:20
+Module not found: Can't resolve '../pkg'
+  15 |
+  16 | if (process.env.CSS_TRANSFORMER_WASM) {
+> 17 |   module.exports = require(`../pkg`);
+     |                    ^^^^^^^^^^^^^^^^^
+  18 | } else {
+  19 |   try {
+  20 |     module.exports = require(`lightningcss-${parts.join('-')}`);
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34) [C:\Users\aarel\Documents\coding\shopify-app\frontend\.next\build\chunks\[root-of-the-server]__67e6589f._.js:172:36])
+    at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23) [C:\Users\aarel\Documents\coding\shopify-app\frontend\.next\build\chunks\[root-of-the-server]__138e99eb._.js:443:31])
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
