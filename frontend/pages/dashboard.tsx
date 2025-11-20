@@ -13,8 +13,11 @@ const resolveApiBaseUrl = (): string => {
     return process.env.NEXT_PUBLIC_API_BASE_URL.replace(/\/$/, '');
   }
 
+  // In dev, Next runs on 3000 and backend on 5000; prefer backend port unless overridden.
   if (typeof window !== 'undefined') {
-    return window.location.origin.replace(/\/$/, '');
+    const { protocol, hostname, port } = window.location;
+    const normalizedPort = port && port !== '3000' ? port : '5000';
+    return `${protocol}//${hostname}:${normalizedPort}`;
   }
 
   return 'http://localhost:5000';

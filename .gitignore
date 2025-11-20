@@ -22,3 +22,8 @@ Thumbs.db
 # Env & DB
 .env
 db.sqlite
+
+# etc.
+err.txt
+test.txt
+new-test.txt

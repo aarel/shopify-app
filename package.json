@@ -7,6 +7,7 @@
   "scripts": {
     "dev:backend": "tsx watch backend/server.ts",
     "dev:frontend": "npm run dev --prefix frontend",
+    "dev:frontend:host": "npm run dev --prefix frontend -- --hostname 0.0.0.0 --port 3000",
     "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
     "build": "tsc --project tsconfig.json",
     "start": "node dist/backend/server.js",

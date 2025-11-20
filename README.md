@@ -51,6 +51,7 @@ This repo ships a simple Shopify-style storefront that tracks orders, exposes we
 - `npm start` – runs the compiled backend (`dist/backend/server.js`).
 - `npm run build --prefix frontend` followed by `npm run start --prefix frontend` – builds and serves the production Next.js app.
 - `npm run tailwind:init` – reinitializes Tailwind and PostCSS configs if you regenerate styles.
+- WSL/Windows note: if you need the Next dev server reachable from the host browser, run `npm run dev:frontend:host` (binds to `0.0.0.0:3000`).
 
 ## Testing webhook flow
 Trigger the webhook locally with curl (adjust port/secret as needed):
